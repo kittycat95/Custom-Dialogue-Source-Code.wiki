@@ -2,7 +2,9 @@
 ***
 if you're gonna wanna use this
 you wanna put it in `mods/your-mod/images/dialogue`
-and it should look like this ![](file:///C:/Users/Acer/Desktop/2024-08-25%20205649.png)
+and it should look like this 
+![2024-08-25 205649](https://github.com/user-attachments/assets/a8de3ba4-dd54-4c03-867d-fa9c870a7b7d)
+
 then when you look for it.
 ***
 
