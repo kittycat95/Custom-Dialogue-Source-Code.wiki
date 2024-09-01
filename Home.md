@@ -1,1 +1,1 @@
-Welcome to the Custom-Dialogue-Source-Code wiki!
+Go to ``
