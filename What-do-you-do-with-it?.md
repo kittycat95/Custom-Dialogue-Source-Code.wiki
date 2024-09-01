@@ -5,7 +5,7 @@ you wanna put it in `mods/your-mod/images/dialogue`
 and it should look like this 
 ![2024-08-25 205649](https://github.com/user-attachments/assets/a8de3ba4-dd54-4c03-867d-fa9c870a7b7d)
 
-then when you look for it.
+then when you look for it,
 ***
 
 **Is it customizable?**
@@ -33,4 +33,4 @@ and go type in every white box `idle` and this
 is the name for the idle sprite so type that
 and now you can customize it however you wan't it to be
 move the sprites around how you want it to be and that's
-all!!.
+all!!,
